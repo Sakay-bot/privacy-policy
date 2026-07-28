@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Политика конфиденциальности</title>
+<style>
+  :root {
+    --text: #1c1c1a;
+    --muted: #5c5a54;
+    --line: #e4e1d8;
+    --bg: #fdfcf9;
+    --accent: #8a6d3b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+  header {
+    margin-bottom: 48px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--line);
+  }
+  h1 {
+    font-size: 2rem;
+    margin: 0 0 12px;
+    letter-spacing: -0.01em;
+  }
+  .meta {
+    font-family: -apple-system, "Segoe UI", sans-serif;
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  h2 {
+    font-size: 1.15rem;
+    margin: 40px 0 12px;
+    font-family: -apple-system, "Segoe UI", sans-serif;
+    font-weight: 600;
+    color: var(--text);
+  }
+  h2 .num {
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+    margin-right: 8px;
+  }
+  p, li { font-size: 1.02rem; }
+  ul { padding-left: 1.3em; }
+  li { margin-bottom: 6px; }
+  .placeholder {
+    background: #f4ecdd;
+    padding: 1px 6px;
+    border-radius: 3px;
+    font-family: -apple-system, "Segoe UI", sans-serif;
+    font-size: 0.92em;
+    color: #6b4f1d;
+  }
+  .note {
+    margin-top: 56px;
+    padding: 16px 20px;
+    border-left: 3px solid var(--accent);
+    background: #f7f3ea;
+    font-family: -apple-system, "Segoe UI", sans-serif;
+    font-size: 0.88rem;
+    color: var(--muted);
+  }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Политика конфиденциальности</h1>
+    <div class="meta">
+      Оператор: <span class="placeholder">[название ИП / ООО / ФИО самозанятого]</span><br>
+      Дата вступления в силу: <span class="placeholder">[дата]</span>
+    </div>
+  </header>
+
+  <p>Настоящая Политика конфиденциальности (далее — «Политика») описывает, какие данные
+  собираются при использовании телеграм-бота <span class="placeholder">[@имя_бота]</span>
+  и связанного с ним Instagram-аккаунта <span class="placeholder">[@имя_аккаунта]</span>
+  (далее — «Сервис»), как они используются и как их можно удалить.</p>
+
+  <h2><span class="num">1.</span>Какие данные собираются</h2>
+  <p>При использовании Сервиса могут обрабатываться следующие данные:</p>
+  <ul>
+    <li><strong>В Telegram:</strong> ваш Telegram ID, username (если он публичный), сообщения,
+    отправленные боту, а также файл квитанции об оплате, который вы присылаете для подтверждения
+    покупки.</li>
+    <li><strong>В Instagram:</strong> публичный username и текст комментария, который вы оставили
+    под постом/рилсом <span class="placeholder">[@имя_аккаунта]</span>, если комментарий содержит
+    ключевые слова, связанные с интересом к продукту.</li>
+  </ul>
+  <p>Сервис не запрашивает и не хранит пароли, номера банковских карт, паспортные данные
+  или иные документы, удостоверяющие личность.</p>
+
+  <h2><span class="num">2.</span>Для чего используются данные</h2>
+  <ul>
+    <li>Обработка заявки на покупку курса и подтверждение оплаты администратором;</li>
+    <li>Выдача персональной одноразовой ссылки-приглашения в закрытый Telegram-канал после
+    подтверждения оплаты;</li>
+    <li>Автоматический ответ в личные сообщения Instagram пользователям, которые оставили
+    комментарий с ключевым словом, с информацией о том, как получить доступ к боту;</li>
+    <li>Внутренняя статистика по заявкам (для работы администратора Сервиса).</li>
+  </ul>
+
+  <h2><span class="num">3.</span>Где и как долго хранятся данные</h2>
+  <p>Данные хранятся в базе данных Сервиса на сервере <span class="placeholder">[укажите страну/
+  хостинг-провайдера, если это важно для ваших пользователей]</span> и доступны только
+  администратору Сервиса. Данные о заявке на оплату (включая квитанцию) хранятся
+  <span class="placeholder">[укажите срок, например: «в течение 12 месяцев с момента
+  обращения»]</span>, после чего могут быть удалены.</p>
+
+  <h2><span class="num">4.</span>Передача данных третьим лицам</h2>
+  <p>Сервис не продаёт и не передаёт ваши данные третьим лицам в рекламных или иных
+  коммерческих целях. Технически данные обрабатываются с использованием следующих
+  сторонних платформ, у каждой из которых действует собственная политика конфиденциальности:</p>
+  <ul>
+    <li>Telegram (Telegram Bot API) — <a href="https://telegram.org/privacy" target="_blank" rel="noopener">telegram.org/privacy</a></li>
+    <li>Meta / Instagram (Instagram Graph API) — <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">facebook.com/privacy/policy</a></li>
+  </ul>
+
+  <h2><span class="num">5.</span>Ваши права</h2>
+  <p>Вы можете в любой момент запросить у администратора Сервиса:</p>
+  <ul>
+    <li>информацию о том, какие данные о вас хранятся;</li>
+    <li>удаление ваших данных (заявок на оплату, истории обращений) из базы Сервиса;</li>
+    <li>прекращение обработки ваших данных — например, заблокировав/удалив Telegram-бота
+    или отозвав согласие иным способом.</li>
+  </ul>
+  <p>Для этого напишите на <span class="placeholder">[контактный email или Telegram для связи]</span>.</p>
+
+  <h2><span class="num">6.</span>Изменения в Политике</h2>
+  <p>Политика может обновляться. Актуальная версия всегда доступна по этой же ссылке;
+  дата последнего изменения указана в начале документа.</p>
+
+  <h2><span class="num">7.</span>Контакты</h2>
+  <p><span class="placeholder">[название ИП / ООО / ФИО]</span><br>
+  Email: <span class="placeholder">[email]</span><br>
+  Telegram: <span class="placeholder">[@username для связи]</span></p>
+
+  <div class="note">
+    Это черновик, составленный как техническая заготовка под требования Meta для публикации
+    приложения. Он не является юридической консультацией. Перед публичным использованием
+    рекомендуется: (1) заполнить все плейсхолдеры реальными данными, (2) при работе с
+    гражданами РФ — сверить формулировки с требованиями 152-ФЗ «О персональных данных»
+    (в частности, может понадобиться отдельное согласие на обработку персональных данных
+    и уведомление в Роскомнадзор), (3) показать итоговый текст юристу, если бизнес
+    масштабируется.
+  </div>
+</div>
+</body>
+</html>
